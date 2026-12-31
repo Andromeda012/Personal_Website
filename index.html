@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=MonteCarlo&family=Silkscreen:wght@400;700&family=Sue+Ellen+Francisco&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header id="site-header">
+    <h1>My Personal Website</h1>
+</header>
+
+<nav id="floating-nav" aria-label="Section navigation">
+    <a href="#space" data-section="space">Space</a>
+    <a href="#fantasy" data-section="fantasy">Fantasy</a>
+    <a href="#ancient" data-section="ancient">Ancient</a>
+    <a href="#hobbies" data-section="hobbies">Bunker</a>
+</nav>
+
+<main>
+
+    <section class="space" id="space">
+
+        <div id="space_header">
+
+            <h3>SPACE SECTION</h3>
+
+        </div>
+
+        <div id="space_visuals">
+
+            <div id="video_card">
+
+                <div id="apollo">
+                    <iframe src="https://www.youtube.com/embed/UExTN3_UOIY?autoplay=1&mute=1"
+                            allow="autoplay; encrypted-media">
+                    </iframe>
+                </div>
+
+                <div id="apollo_content">
+                    <p>Apollo 11 remains the clearest proof of what disciplined engineering
+                        and curiosity can achieve beyond Earth's orbit.</p>
+                </div>
+
+            </div>
+
+            <div id="gif_card">
+
+                <div id="space_gif">
+                    <img src="images/star_wars.gif" alt="Anakin Skywalker and Obi-Wan Kenobi clashing lightsabers on fiery Mustafar">
+                </div>
+
+                <div id="gif_content">
+                    <p>Sci-fi turned my early fascination with the night sky into a
+                        habit of questioning scale, power, and human limits.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="space_terms">
+
+            <div id="blackhole_card">
+
+                <div id="blackhole_image">
+                    <a href="https://en.wikipedia.org/wiki/Black_hole" target="_blank" rel="noopener noreferrer">
+                        <img src="images/blackhole.jpeg" alt="Black hole surrounded by a glowing orange accretion disk in deep space">
+                    </a>
+                </div>
+
+                <div id="blackhole_content">
+                    <p>Regions where gravity overwhelms everything else, forcing me to rethink how time,
+                        space, and causality actually behave.</p>
+                </div>
+
+            </div>
+
+            <div id="pulsar_card">
+
+                <div id="pulsar_image">
+                    <a href="https://en.wikipedia.org/wiki/Pulsar" target="_blank" rel="noopener noreferrer">
+                       <img src="images/pulsar.jpeg" alt="Spinning blue pulsar emitting magnetic field lines and cosmic jets">
+                    </a>
+                </div>
+
+                <div id="pulsar_content">
+                    <p>Extreme density turned into cosmic clockwork—lighthouse beams
+                        sweeping across darkness with unsettling precision.</p>
+                </div>
+
+            </div>
+
+            <div id="nebula_card">
+
+                <div id="nebula_image">
+                    <a href="https://en.wikipedia.org/wiki/Nebula" target="_blank" rel="noopener noreferrer">
+                       <img src="images/nebula.jpeg" alt="Colorful nebula cloud of glowing interstellar gas and stars">
+                    </a>
+                </div>
+
+                <div id="nebula_content">
+                    <p>Stellar nurseries and remnants where raw dust and gas still
+                        look like deliberate composition before any human eye arrives.</p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="fantasy" id="fantasy">
+
+        <div id="fantasy_header">
+            <h3>FANTASY SECTION</h3>
+        </div>
+
+        <div id="fantasy_visuals">
+
+            <div id="got_card">
+
+                <div>
+                    <img src="images/game_of_thrones.gif" alt="Fiery dragon flames erupting in a scene from Game of Thrones">
+                </div>
+
+                <div id="got_content">
+                    <p>A brutal world where ambition shapes empires faster than honor can protect them.</p>
+                </div>
+
+            </div>
+
+            <div id="hp_card">
+
+                <div>
+                    <img src="images/harry_potter.gif" alt="Harry Potter soaring with outstretched arms on Buckbeak above a lake">
+                </div>
+
+                <div id="hp_content">
+                    <p>The first universe that made ordinary days feel like a hidden door to something larger.</p>
+                </div>
+
+            </div>
+
+            <div id="lotr_card">
+
+                <div>
+                    <img src="images/lord_of_the_rings.gif" alt="Witch-king of Angmar wearing an iron spiked crown in The Lord of the Rings">
+                </div>
+
+                <div id="lotr_content">
+                    <p>A timeless myth about quiet courage standing firm against overwhelming darkness.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="fantasy_quote">
+
+             <div>
+                  <blockquote id="quote_item">“Not all those who wander are lost.”</blockquote>
+                  <span id="quote_author">— J. R. R. Tolkien</span>
+             </div>
+
+             <hr>
+             <br>
+
+             <div>
+                  <button id="quote_changer"> Next Quote </button>
+             </div>
+        </div>
+
+    </section>
+
+    <section class="ancient" id="ancient">
+
+        <div id="ancient_header">
+            <h3>ANCIENT SECTION</h3>
+        </div>
+
+        <div id="ancient_visuals">
+
+            <div id="geography">
+
+                <div>
+                    <img src="images/geography.jpeg" alt="Vintage world map on a wooden desk with brass compasses and a small globe">
+                </div>
+
+                <h4>Geography</h4>
+
+                <ul class="ancient_list">
+                    <li>Guns, Germs, and Steel — J. Diamond</li>
+                    <li>Prisoners of Geography — T. Marshall</li>
+                    <li>The Silk Roads — P. Frankopan</li>
+                </ul>
+
+            </div>
+
+            <div id="history">
+
+                <div>
+                    <img src="images/history.jpeg" alt="Open illuminated history manuscript on a wooden table with coins, a key, and an oil lamp">
+                </div>
+
+                <h4>History</h4>
+
+                <ul class="ancient_list">
+                    <li>Sapiens — Y. N. Harari</li>
+                    <li>The Histories — Herodotus</li>
+                    <li>The Decline and Fall of the Roman Empire — E. Gibbon</li>
+                </ul>
+
+            </div>
+
+            <div id="philosophy">
+
+                <div>
+                    <img src="images/philosophy.jpeg" alt="Classical marble philosopher bust beside an open book, hourglass, and skull on a study table">
+                </div>
+
+                <h4>Philosophy</h4>
+
+                <ul class="ancient_list">
+                    <li>The Age of Surveillance Capitalism — S. Zuboff</li>
+                    <li>Meditations — Marcus Aurelius</li>
+                    <li>The Republic — Plato</li>
+                </ul>
+
+            </div>
+
+            <div id="science">
+
+                <div>
+                    <img src="images/science.jpeg" alt="Antique brass armillary sphere, telescope, globe, and astronomy sketches on a wooden desk">
+                </div>
+
+                <h4>Science</h4>
+
+                <ul class="ancient_list">
+                    <li>Cosmos — Carl Sagan</li>
+                    <li>A Brief History of Time — Stephen Hawking</li>
+                    <li>The Selfish Gene — Richard Dawkins</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="hobbies" id="hobbies">
+
+        <div id="hobbies_header">
+            <h3>THE BUNKER — HOBBIES</h3>
+        </div>
+
+        <div id="hobbies_visuals">
+
+             <div id="coding_card">
+                  <h4>Software & Engineering</h4>
+                  <p>Building web apps, automation tools, and custom systems from scratch—turning messy problems into clean, working code.</p>
+                  <ul class="hobbies_list">
+                      <li>Python, Flask &amp; SQLAlchemy</li>
+                      <li>HTML, CSS &amp; JavaScript</li>
+                      <li>Local AI &amp; Automation Workflows</li>
+                   </ul>
+             </div>
+
+             <div id="music_card">
+                  <h4>Music & Production</h4>
+                  <p>Writing by ear, blending atmospheric passages with heavy odd-meter riffs, and turning late-night sketches into full tracks.</p>
+                  <ul class="hobbies_list">
+                      <li>Acoustic Guitar &amp; Ear Training</li>
+                      <li>FL Studio Producer Edition</li>
+                      <li>Progressive Metal &amp; Dynamic Mixing</li>
+                  </ul>
+             </div>
+
+             <div id="boxing_card">
+                  <h4>Boxing & Discipline</h4>
+                  <p>Where screen fatigue ends. Focusing on rhythm, footwork, and repetition to keep the mind sharp outside the desk.</p>
+                  <ul class="hobbies_list">
+                      <li>Heavy Bag &amp; Conditioning</li>
+                      <li>Footwork &amp; Timing Drills</li>
+                      <li>Consistency Over Intensity</li>
+                  </ul>
+             </div>
+
+        </div>
+
+    </section>
+</main>
+
+<footer id="floating-footer">
+    <span>© 2026 Talha Eren Baysan</span>
+    <span class="footer-sep">·</span>
+    <a href="https://github.com/Andromeda012" target="_blank" rel="noopener noreferrer">GitHub</a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
